@@ -116,20 +116,6 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
         if (activeLayer === 'roads' && !req.category.includes('Roads')) return;
 
         const isReqSelected = selectedCitizenIssue?.id === req.id;
-        const iconEmoji = req.isResolved
-          ? '✅'
-          : req.category.includes('Water')
-          ? '💧'
-          : req.category.includes('Roads')
-          ? '🛣️'
-          : req.category.includes('Healthcare')
-          ? '🏥'
-          : req.category.includes('School')
-          ? '🏫'
-          : req.category.includes('Power')
-          ? '⚡'
-          : '🚨';
-
         const pinColor = req.isResolved 
           ? '#10b981' 
           : req.severity === 'Critical' 
@@ -190,7 +176,7 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
                 font-size: ${isReqSelected ? '18px' : '15px'};
                 line-height: 1;
               ">
-                ${iconEmoji}
+                <span style="display:block;width:6px;height:6px;border-radius:9999px;background:#ffffff;margin:4px auto 0;"></span>
               </div>
             </div>
           </div>
@@ -214,12 +200,12 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
         reqMarker.bindTooltip(`
           <div style="font-family: sans-serif; font-size: 12px; padding: 6px; max-width: 240px;">
             <div style="font-weight: 800; color: #002663; font-size: 13px;">${req.title}</div>
-            <div style="color: #475569; font-size: 11px; margin-top: 2px;">📍 ${req.blockOrWard || req.district}, ${req.state}</div>
-            <div style="color: #64748b; font-size: 10px; font-family: monospace;">🌐 Lat: ${req.coordinates[0].toFixed(4)}°, Lng: ${req.coordinates[1].toFixed(4)}°</div>
+            <div style="color: #475569; font-size: 11px; margin-top: 2px;">${req.blockOrWard || req.district}, ${req.state}</div>
+            <div style="color: #64748b; font-size: 10px; font-family: monospace;">Lat: ${req.coordinates[0].toFixed(4)}°, Lng: ${req.coordinates[1].toFixed(4)}°</div>
             ${req.isResolved ? `
-              <div style="color: #059669; font-weight: 800; margin-top: 4px;">✅ RESOLVED & COMPLETED</div>
+              <div style="color: #059669; font-weight: 800; margin-top: 4px;">RESOLVED & COMPLETED</div>
             ` : `
-              <div style="color: #ef4444; font-weight: 700; margin-top: 4px;">⚡ Priority: ${req.urgencyScore}/100 (${req.severity})</div>
+              <div style="color: #ef4444; font-weight: 700; margin-top: 4px;">Priority: ${req.urgencyScore}/100 (${req.severity})</div>
             `}
             <div style="color: #15803d; font-size: 10px; font-weight: 600; margin-top: 2px;">Token: ${req.trackingNumber}</div>
           </div>
@@ -280,7 +266,7 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
         marker.bindTooltip(`
           <div style="font-family: sans-serif; font-size: 12px; padding: 4px;">
             <strong>${dist.name}, ${dist.state}</strong><br/>
-            <span style="color: #64748b; font-size: 10px;">🌐 ${dist.coordinates[0].toFixed(4)}° N, ${dist.coordinates[1].toFixed(4)}° E</span><br/>
+            <span style="color: #64748b; font-size: 10px;">${dist.coordinates[0].toFixed(4)}° N, ${dist.coordinates[1].toFixed(4)}° E</span><br/>
             <span style="color: #ea580c; font-weight: bold;">Deficit Score: ${dist.compositeDeficitScore}/100</span><br/>
             <span>${dist.totalRequests} aggregated citizen demands</span>
           </div>
@@ -316,7 +302,7 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
         });
 
         const targetMarker = L.marker(coords, { icon: targetIcon }).addTo(mapInstanceRef.current);
-        targetMarker.bindTooltip(`<strong>📍 Location: ${searchQuery}</strong><br/><span style="font-size: 10px; font-family: monospace;">[${coords[0].toFixed(4)}, ${coords[1].toFixed(4)}]</span>`, { permanent: true, direction: 'top' });
+        targetMarker.bindTooltip(`<strong>Location: ${searchQuery}</strong><br/><span style="font-size: 10px; font-family: monospace;">[${coords[0].toFixed(4)}, ${coords[1].toFixed(4)}]</span>`, { permanent: true, direction: 'top' });
         
         setTimeout(() => {
           if (mapInstanceRef.current) {
@@ -357,7 +343,7 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
         });
 
         const marker = L.marker(gps.coordinates, { icon: myGpsIcon }).addTo(mapInstanceRef.current);
-        marker.bindTooltip(`<strong>📍 Your Live GPS Location</strong><br/><span style="font-size: 10px;">Accuracy: ~${gps.accuracyMeters || 10}m</span><br/><span style="font-size: 10px; font-family: monospace;">${gps.coordinates[0].toFixed(5)}° N, ${gps.coordinates[1].toFixed(5)}° E</span>`, { permanent: true, direction: 'top' });
+        marker.bindTooltip(`<strong>Your Live GPS Location</strong><br/><span style="font-size: 10px;">Accuracy: ~${gps.accuracyMeters || 10}m</span><br/><span style="font-size: 10px; font-family: monospace;">${gps.coordinates[0].toFixed(5)}° N, ${gps.coordinates[1].toFixed(5)}° E</span>`, { permanent: true, direction: 'top' });
         gpsMarkerRef.current = marker;
       }
     } catch (err) {
@@ -437,7 +423,7 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
                 : 'bg-amber-50 text-amber-800 hover:bg-amber-100'
             }`}
           >
-            ★ NITI Aspirational
+            NITI Aspirational
           </button>
           <button
             onClick={() => setActiveLayer('water')}
@@ -447,7 +433,7 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
                 : 'bg-blue-50 text-blue-700 hover:bg-blue-100'
             }`}
           >
-            💧 Jal Jeevan
+            Jal Jeevan
           </button>
           <button
             onClick={() => setActiveLayer('roads')}
@@ -457,7 +443,7 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
                 : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'
             }`}
           >
-            🛣️ PMGSY Roads
+            PMGSY Roads
           </button>
           <button
             onClick={() => setActiveLayer('resolved')}
@@ -579,7 +565,7 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
                 </div>
                 {/* Exact Coordinates Display */}
                 <div className="mt-2 bg-slate-50 border border-slate-200 px-2.5 py-1.5 rounded-lg flex items-center justify-between text-[11px] font-mono text-slate-600">
-                  <span>📍 GPS Coordinates:</span>
+                  <span>GPS Coordinates:</span>
                   <span className="font-bold text-blue-700">
                     {selectedCitizenIssue.coordinates[0].toFixed(4)}° N, {selectedCitizenIssue.coordinates[1].toFixed(4)}° E
                   </span>
@@ -596,7 +582,7 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
                 {selectedCitizenIssue.isResolved ? (
                   <div className="p-3.5 bg-emerald-50 rounded-xl border border-emerald-200 text-emerald-900 space-y-1">
                     <span className="font-bold text-[10px] uppercase block text-emerald-950">
-                      ✅ Civil Resolution Verified & Logged:
+                      Civil Resolution Verified & Logged:
                     </span>
                     <p className="text-xs font-semibold">
                       {selectedCitizenIssue.resolutionNotes || 'Civil infrastructure repair verified and completed.'}
@@ -690,7 +676,7 @@ export const HotspotMap: React.FC<HotspotMapProps> = ({
                   </div>
                   <div className="truncate font-semibold mt-0.5">{r.district}, {r.state}</div>
                   <div className="text-[10px] font-mono text-slate-500 mt-0.5">
-                    📍 {r.coordinates[0].toFixed(4)}°, {r.coordinates[1].toFixed(4)}°
+                    {r.coordinates[0].toFixed(4)}°, {r.coordinates[1].toFixed(4)}°
                   </div>
                 </button>
               ))}

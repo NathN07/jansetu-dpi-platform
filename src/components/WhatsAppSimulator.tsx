@@ -44,7 +44,7 @@ export const WhatsAppSimulator: React.FC<WhatsAppSimulatorProps> = ({ onAddReque
     {
       id: 'm1',
       sender: 'bot',
-      text: '🙏 नमस्ते / Hello! JanSetu AI नागरिक सेवा केंद्र में आपका स्वागत है। आप अपनी स्थानीय भाषा (বাংলা, हिन्दी, English, தமிழ், etc.) में सड़क, पानी, बिजली, स्कूल या स्वास्थ्य संबंधी समस्या लिख सकते हैं या ऑडियो भेज सकते हैं।',
+      text: 'नमस्ते / Hello! JanSetu AI नागरिक सेवा केंद्र में आपका स्वागत है। आप अपनी स्थानीय भाषा (বাংলা, हिन्दी, English, தமிழ், etc.) में सड़क, पानी, बिजली, स्कूल या स्वास्थ्य संबंधी समस्या लिख सकते हैं या ऑडियो भेज सकते हैं।',
       time: '10:14 AM'
     }
   ]);
@@ -138,7 +138,7 @@ export const WhatsAppSimulator: React.FC<WhatsAppSimulatorProps> = ({ onAddReque
       const fallbackReply = {
         id: `bot-${Date.now()}`,
         sender: 'bot' as const,
-        text: `✅ Your issue has been registered into the National Hotspot Map and forwarded to the District Magistrate.`,
+        text: `Your issue has been registered into the National Hotspot Map and forwarded to the District Magistrate.`,
         time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
         ticketCard: {
           trackingNumber: `JS-WA-2026-${Math.floor(1000 + Math.random() * 9000)}`,
@@ -184,7 +184,7 @@ export const WhatsAppSimulator: React.FC<WhatsAppSimulatorProps> = ({ onAddReque
               }
               className="px-3 py-1.5 rounded-lg bg-emerald-900/80 hover:bg-emerald-800 text-emerald-200 text-xs font-semibold border border-emerald-700/50 transition cursor-pointer"
             >
-              💧 Ranaghat, West Bengal (Water)
+              Ranaghat, West Bengal (Water)
             </button>
             <button
               onClick={() =>
@@ -195,7 +195,7 @@ export const WhatsAppSimulator: React.FC<WhatsAppSimulatorProps> = ({ onAddReque
               }
               className="px-3 py-1.5 rounded-lg bg-emerald-900/80 hover:bg-emerald-800 text-emerald-200 text-xs font-semibold border border-emerald-700/50 transition cursor-pointer"
             >
-              🌉 Bengali Voice/Text
+              Bengali Voice/Text
             </button>
             <button
               onClick={() =>
@@ -206,7 +206,7 @@ export const WhatsAppSimulator: React.FC<WhatsAppSimulatorProps> = ({ onAddReque
               }
               className="px-3 py-1.5 rounded-lg bg-emerald-900/80 hover:bg-emerald-800 text-emerald-200 text-xs font-semibold border border-emerald-700/50 transition cursor-pointer"
             >
-              🛣️ Hindi (Road Issue)
+              Hindi (Road Issue)
             </button>
           </div>
         </div>

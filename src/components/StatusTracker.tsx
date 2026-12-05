@@ -189,7 +189,7 @@ export const StatusTracker: React.FC<StatusTrackerProps> = ({ isOpen, onClose, r
                             : 'bg-slate-200 text-slate-500'
                         }`}
                       >
-                        {isDone ? '✓' : idx + 1}
+                        {isDone ? <CheckCircle2 className="w-4 h-4" /> : idx + 1}
                       </div>
                       <div>
                         <div className="flex items-center gap-2">

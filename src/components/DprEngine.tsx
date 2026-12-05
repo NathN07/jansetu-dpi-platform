@@ -338,8 +338,7 @@ export const DprEngine: React.FC<DprEngineProps> = ({
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center font-bold text-amber-400 text-lg">
-                  🏛️
-                </div>
+                                  </div>
                 <div>
                   <span className="text-[10px] text-orange-400 uppercase font-bold tracking-widest block">
                     GOVERNMENT OF INDIA • NITI AAYOG / GATI SHAKTI
@@ -543,7 +542,7 @@ export const DprEngine: React.FC<DprEngineProps> = ({
             }
             className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium transition cursor-pointer"
           >
-            💧 UP Water Deficits
+            UP Water Deficits
           </button>
           <button
             type="button"
@@ -554,7 +553,7 @@ export const DprEngine: React.FC<DprEngineProps> = ({
             }
             className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium transition cursor-pointer"
           >
-            💰 ₹100 Cr Budget Simulation
+            ₹100 Cr Budget Simulation
           </button>
           <button
             type="button"
@@ -565,7 +564,7 @@ export const DprEngine: React.FC<DprEngineProps> = ({
             }
             className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium transition cursor-pointer"
           >
-            📝 Draft Cabinet Note
+            Draft Cabinet Note
           </button>
         </div>
 

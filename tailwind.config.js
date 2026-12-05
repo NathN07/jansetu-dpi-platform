@@ -23,6 +23,15 @@ export default {
           700: '#15803d',
           800: '#166534'
         },
+        jan: {
+          ink: '#1B2433',
+          navy: '#14213D',
+          gold: '#B8862B',
+          goldSoft: '#F3EBDD',
+          sage: '#2F6F57',
+          mist: '#F6F5F1',
+          line: '#E4E1D8'
+        },
         ashokaNavy: {
           800: '#002663',
           900: '#001a44',
@@ -30,7 +39,8 @@ export default {
         }
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        sans: ['Plus Jakarta Sans', 'system-ui', '-apple-system', 'sans-serif'],
+        display: ['Fraunces', 'Georgia', 'serif'],
       }
     },
   },
