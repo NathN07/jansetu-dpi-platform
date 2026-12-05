@@ -398,17 +398,17 @@ Do NOT include markdown backticks.`;
 
   if (isBengali && !isHindi) {
     if (/[\u0980-\u09FF]/.test(userText)) {
-      replyText = `🙏 নমস্কার! JanSetu AI সিটিজেন সেবায় আপনার অভিযোগটি নথিভুক্ত করা হয়েছে।\n\n📌 অবস্থান: ${locationLabel}\n⚡ বিভাগ: ${category}\n\nআপনার এলাকা ${locationLabel}-এর সমস্যাটিকে জাতীয় হটস্পট ম্যাপে যুক্ত করে জেলা প্রশাসনের কাছে দ্রুত ব্যবস্থা গ্রহণের জন্য পাঠানো হয়েছে।`;
+      replyText = `নমস্কার! JanSetu AI সিটিজেন সেবায় আপনার অভিযোগটি নথিভুক্ত করা হয়েছে।\n\nঅবস্থান: ${locationLabel}\nবিভাগ: ${category}\n\nআপনার এলাকা ${locationLabel}-এর সমস্যাটিকে জাতীয় হটস্পট ম্যাপে যুক্ত করে জেলা প্রশাসনের কাছে দ্রুত ব্যবস্থা গ্রহণের জন্য পাঠানো হয়েছে।`;
     } else {
-      replyText = `🙏 Hello! Your development request regarding ${locationLabel} has been successfully recorded in JanSetu AI.\n\n📌 Sector: ${category}\n📍 Location: ${locationLabel}\n⚡ Severity: ${severity} (Priority Score: ${urgency}/100)\n\nWe have clustered your issue into the National DPI Hotspot Map and forwarded it to the relevant District Magistrate & PWD authorities for fast-track inspection.`;
+      replyText = `Hello! Your development request regarding ${locationLabel} has been successfully recorded in JanSetu AI.\n\nSector: ${category}\nLocation: ${locationLabel}\nSeverity: ${severity} (Priority Score: ${urgency}/100)\n\nWe have clustered your issue into the National DPI Hotspot Map and forwarded it to the relevant District Magistrate & PWD authorities for fast-track inspection.`;
     }
   } else if (isHindi) {
-    replyText = `🙏 नमस्ते! JanSetu AI नागरिक सेवा में आपकी शिकायत दर्ज कर ली गई है।\n\n📌 क्षेत्र: ${locationLabel}\n⚡ श्रेणी: ${category}\nगंभीरता: ${severity}\n\nआपकी मांग को राष्ट्रीय हॉटस्पॉट मैप में जोड़ दिया गया है और NITI Aayog / संबंधित विभाग को DPR निर्माण हेतु प्रेषित कर दिया गया है।`;
+    replyText = `नमस्ते! JanSetu AI नागरिक सेवा में आपकी शिकायत दर्ज कर ली गई है।\n\nक्षेत्र: ${locationLabel}\nश्रेणी: ${category}\nगंभीरता: ${severity}\n\nआपकी मांग को राष्ट्रीय हॉटस्पॉट मैप में जोड़ दिया गया है और NITI Aayog / संबंधित विभाग को DPR निर्माण हेतु प्रेषित कर दिया गया है।`;
   } else if (isTamil) {
-    replyText = `🙏 வணக்கம்! JanSetu AI அமைப்பில் உங்கள் கோரிக்கை பதிவு செய்யப்பட்டுள்ளது.\n\n📌 இடம்: ${locationLabel}\n⚡ துறை: ${category}\n\nமாவட்ட நிர்வாகத்திற்கு உடனடி நடவடிக்கைக்காக அனுப்பப்பட்டுள்ளது.`;
+    replyText = `வணக்கம்! JanSetu AI அமைப்பில் உங்கள் கோரிக்கை பதிவு செய்யப்பட்டுள்ளது.\n\nஇடம்: ${locationLabel}\nதுறை: ${category}\n\nமாவட்ட நிர்வாகத்திற்கு உடனடி நடவடிக்கைக்காக அனுப்பப்பட்டுள்ளது.`;
   } else {
     // English default
-    replyText = `🙏 Hello! We have registered your grievance regarding the infrastructure issue in ${locationLabel}.\n\n📌 Sector: ${category}\n📍 Area: ${locationLabel}\n⚡ Status: AI-Verified (${severity} Priority)\n\nYour demand has been clustered into the National Geospatial Hotspot Map and forwarded for Autonomous DPR formulation under central schemes.`;
+    replyText = `Hello! We have registered your grievance regarding the infrastructure issue in ${locationLabel}.\n\nSector: ${category}\nArea: ${locationLabel}\nStatus: AI-Verified (${severity} Priority)\n\nYour demand has been clustered into the National Geospatial Hotspot Map and forwarded for Autonomous DPR formulation under central schemes.`;
   }
 
   return {
@@ -558,7 +558,7 @@ Provide a structured, authoritative policy briefing with clear headings, bullets
   const q = userQuestion.toLowerCase();
 
   if (q.includes('ranaghat') || q.includes('bengal') || q.includes('nadia')) {
-    return `### 🏛️ Policy Briefing: Nadia District (West Bengal) — Ranaghat Infrastructure Corridor
+    return `### Policy Briefing: Nadia District (West Bengal) — Ranaghat Infrastructure Corridor
 
 **1. Situation Analysis:**
 * **Active Citizen Grievances:** 412 verified distress records across Ranaghat I & II blocks.
@@ -574,7 +574,7 @@ Provide a structured, authoritative policy briefing with clear headings, bullets
 2. **Economic Return:** Protects daily livelihood transit for 48,000 citizens and eliminates monsoon flood cutoffs.`;
   }
 
-  return `### 🇮🇳 Strategic Governance Directive — JanSetu AI Decision Engine
+  return `### Strategic Governance Directive — JanSetu AI Decision Engine
 
 **Executive Summary for Policymakers:**
 Based on continuous synthesis of **284,190+ citizen requests** across 28 Indian States & 8 Union Territories:

@@ -212,7 +212,7 @@ LIMIT 6;`
           <div className="space-y-3 text-xs">
             <div>
               <div className="flex justify-between font-semibold text-slate-700 mb-1">
-                <span>💧 Piped Water / Jal Jeevan Mission</span>
+                <span>Piped Water / Jal Jeevan Mission</span>
                 <span className="font-bold text-slate-900">34.2% (97,200 pings)</span>
               </div>
               <div className="w-full h-3 rounded-full bg-slate-100 overflow-hidden">
@@ -222,7 +222,7 @@ LIMIT 6;`
 
             <div>
               <div className="flex justify-between font-semibold text-slate-700 mb-1">
-                <span>🛣️ Rural & State Roads / PMGSY</span>
+                <span>Rural & State Roads / PMGSY</span>
                 <span className="font-bold text-slate-900">28.4% (80,700 pings)</span>
               </div>
               <div className="w-full h-3 rounded-full bg-slate-100 overflow-hidden">
@@ -232,7 +232,7 @@ LIMIT 6;`
 
             <div>
               <div className="flex justify-between font-semibold text-slate-700 mb-1">
-                <span>🏥 Primary Healthcare / Ayushman Bharat</span>
+                <span>Primary Healthcare / Ayushman Bharat</span>
                 <span className="font-bold text-slate-900">18.6% (52,800 pings)</span>
               </div>
               <div className="w-full h-3 rounded-full bg-slate-100 overflow-hidden">
@@ -242,7 +242,7 @@ LIMIT 6;`
 
             <div>
               <div className="flex justify-between font-semibold text-slate-700 mb-1">
-                <span>🏫 School Infrastructure / Samagra Shiksha</span>
+                <span>School Infrastructure / Samagra Shiksha</span>
                 <span className="font-bold text-slate-900">11.1% (31,500 pings)</span>
               </div>
               <div className="w-full h-3 rounded-full bg-slate-100 overflow-hidden">
@@ -252,7 +252,7 @@ LIMIT 6;`
 
             <div>
               <div className="flex justify-between font-semibold text-slate-700 mb-1">
-                <span>⚡ Power & Solar / PM Surya Ghar</span>
+                <span>Power & Solar / PM Surya Ghar</span>
                 <span className="font-bold text-slate-900">7.7% (21,900 pings)</span>
               </div>
               <div className="w-full h-3 rounded-full bg-slate-100 overflow-hidden">

@@ -329,14 +329,7 @@ export const App: React.FC = () => {
             </div>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500">
-            <div className="flex items-center gap-1.5">
-              <span>Built for</span>
-              <span className="font-bold text-slate-300">
-                Build with AI: Code for Communities — Second Edition
-              </span>
-              <span>• Integrated with Google AI</span>
-            </div>
+          <div className="flex flex-col sm:flex-row items-center justify-end gap-2 text-[11px] text-slate-500">
             <div className="flex items-center gap-2">
               <span className="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
               <span>Open Source Digital Public Good (DPG)</span>

@@ -236,13 +236,13 @@ export const Navbar: React.FC<NavbarProps> = ({
             onClick={() => setCurrentTab('citizen')}
             className={`px-2.5 py-1 rounded whitespace-nowrap ${currentTab === 'citizen' ? 'bg-orange-100 text-orange-800 font-bold' : 'text-slate-600'}`}
           >
-            📢 Citizen
+            Citizen
           </button>
           <button
             onClick={() => setCurrentTab('whatsapp')}
             className={`px-2.5 py-1 rounded whitespace-nowrap ${currentTab === 'whatsapp' ? 'bg-emerald-100 text-emerald-800 font-bold' : 'text-slate-600'}`}
           >
-            💬 WhatsApp
+            WhatsApp
           </button>
           {userRole === 'official' && (
             <>
@@ -250,19 +250,19 @@ export const Navbar: React.FC<NavbarProps> = ({
                 onClick={() => setCurrentTab('map')}
                 className={`px-2.5 py-1 rounded whitespace-nowrap ${currentTab === 'map' ? 'bg-blue-100 text-blue-800 font-bold' : 'text-slate-600'}`}
               >
-                🗺️ Hotspots
+                Hotspots
               </button>
               <button
                 onClick={() => setCurrentTab('dpr')}
                 className={`px-2.5 py-1 rounded whitespace-nowrap ${currentTab === 'dpr' ? 'bg-indigo-100 text-indigo-800 font-bold' : 'text-slate-600'}`}
               >
-                📑 AI DPR
+                AI DPR
               </button>
               <button
                 onClick={() => setCurrentTab('analytics')}
                 className={`px-2.5 py-1 rounded whitespace-nowrap ${currentTab === 'analytics' ? 'bg-purple-100 text-purple-800 font-bold' : 'text-slate-600'}`}
               >
-                📊 Analytics
+                Analytics
               </button>
             </>
           )}

@@ -5,6 +5,29 @@
 @layer base {
   body {
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F6F5F1;
+    color: #1B2433;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3 {
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .jan-card {
+    background: #FFFFFF;
+    border: 1px solid #E4E1D8;
+    border-radius: 16px;
+    box-shadow: 0 1px 2px rgba(20, 33, 61, 0.04), 0 8px 24px -12px rgba(20, 33, 61, 0.12);
+  }
+  .jan-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #B8862B;
   }
 }
 
@@ -14,14 +37,14 @@
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #f1f5f9;
+  background: #F6F5F1;
 }
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: #D6D2C6;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background: #B5AF9E;
 }
 
 /* Pulse animation for live beacons */

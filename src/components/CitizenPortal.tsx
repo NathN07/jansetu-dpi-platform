@@ -478,28 +478,28 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                 onClick={() => applyPreset('water')}
                 className="px-3 py-1.5 rounded-lg bg-blue-900/60 hover:bg-blue-800 text-blue-200 text-xs font-semibold border border-blue-700/50 transition cursor-pointer flex items-center gap-1"
               >
-                💧 Arsenic Water Pipe Burst (UP)
+                Arsenic Water Pipe Burst (UP)
               </button>
               <button
                 type="button"
                 onClick={() => applyPreset('bridge')}
                 className="px-3 py-1.5 rounded-lg bg-emerald-900/60 hover:bg-emerald-800 text-emerald-200 text-xs font-semibold border border-emerald-700/50 transition cursor-pointer flex items-center gap-1"
               >
-                🌉 Washed Out Tribal Bridge (Odisha)
+                Washed Out Tribal Bridge (Odisha)
               </button>
               <button
                 type="button"
                 onClick={() => applyPreset('clinic')}
                 className="px-3 py-1.5 rounded-lg bg-rose-900/60 hover:bg-rose-800 text-rose-200 text-xs font-semibold border border-rose-700/50 transition cursor-pointer flex items-center gap-1"
               >
-                🏥 Collapsed Health Clinic Roof (Jharkhand)
+                Collapsed Health Clinic Roof (Jharkhand)
               </button>
               <button
                 type="button"
                 onClick={() => applyPreset('school')}
                 className="px-3 py-1.5 rounded-lg bg-amber-900/60 hover:bg-amber-800 text-amber-200 text-xs font-semibold border border-amber-700/50 transition cursor-pointer flex items-center gap-1"
               >
-                🏫 Girls School Sanitation Deficit (Bihar)
+                Girls School Sanitation Deficit (Bihar)
               </button>
             </div>
           </div>
@@ -783,18 +783,18 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                     onChange={(e) => setCategory(e.target.value)}
                     className="w-full text-sm rounded-xl border border-slate-300 p-2.5 bg-white focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500"
                   >
-                    <option value="Piped Water / Jal Jeevan Mission">💧 Piped Water / Jal Jeevan Mission</option>
-                    <option value="Rural & State Roads / PMGSY">🛣️ Rural & State Roads / PMGSY</option>
-                    <option value="Primary Healthcare / Ayushman Bharat">🏥 Primary Healthcare / Ayushman Bharat</option>
-                    <option value="School Infrastructure / Samagra Shiksha">🏫 School Infrastructure / Samagra Shiksha</option>
-                    <option value="Power & Solar / PM Surya Ghar">⚡ Power & Solar / PM Surya Ghar</option>
-                    <option value="Sanitation & Solid Waste / Swachh Bharat">🚯 Sanitation & Solid Waste / Swachh Bharat</option>
-                    <option value="Flood & Drainage Resilience">🌊 Flood & Drainage Resilience</option>
-                    <option value="Street Lighting & Public Safety">💡 Street Lighting & Public Safety</option>
-                    <option value="Public Transport & Connectivity">🚌 Public Transport & Connectivity</option>
-                    <option value="Irrigation & Agriculture">🌾 Irrigation & Agriculture</option>
-                    <option value="Digital & Telecom Connectivity">📶 Digital & Telecom Connectivity</option>
-                    <option value="Other / Custom Infrastructure Issue">➕ Other / Custom Infrastructure Issue</option>
+                    <option value="Piped Water / Jal Jeevan Mission">Piped Water / Jal Jeevan Mission</option>
+                    <option value="Rural & State Roads / PMGSY">Rural & State Roads / PMGSY</option>
+                    <option value="Primary Healthcare / Ayushman Bharat">Primary Healthcare / Ayushman Bharat</option>
+                    <option value="School Infrastructure / Samagra Shiksha">School Infrastructure / Samagra Shiksha</option>
+                    <option value="Power & Solar / PM Surya Ghar">Power & Solar / PM Surya Ghar</option>
+                    <option value="Sanitation & Solid Waste / Swachh Bharat">Sanitation & Solid Waste / Swachh Bharat</option>
+                    <option value="Flood & Drainage Resilience">Flood & Drainage Resilience</option>
+                    <option value="Street Lighting & Public Safety">Street Lighting & Public Safety</option>
+                    <option value="Public Transport & Connectivity">Public Transport & Connectivity</option>
+                    <option value="Irrigation & Agriculture">Irrigation & Agriculture</option>
+                    <option value="Digital & Telecom Connectivity">Digital & Telecom Connectivity</option>
+                    <option value="Other / Custom Infrastructure Issue">Other / Custom Infrastructure Issue</option>
                   </select>
 
                   {/* Custom Category Input if 'Other' selected */}
@@ -809,7 +809,7 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                     />
                   ) : (
                     <div className="flex items-center text-xs text-slate-500 px-3 py-2 bg-slate-50 rounded-xl border border-slate-200">
-                      <span>✓ Standard DPI Sector Classified</span>
+                      <span>Standard DPI Sector Classified</span>
                     </div>
                   )}
                 </div>
@@ -959,7 +959,7 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
-                <span>🏛️ Live Hotspots</span>
+                <span>Live Hotspots</span>
                 <span className="text-[10px] font-mono text-emerald-600">({publishedRequests.length})</span>
               </button>
 
@@ -972,7 +972,7 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
-                <span>👥 Needs Review</span>
+                <span>Needs Review</span>
                 <span className="text-[10px] font-mono text-amber-600">({reviewQueueRequests.length})</span>
               </button>
 
@@ -985,16 +985,16 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                     : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
-                <span>✅ Resolved Works</span>
+                <span>Resolved Works</span>
                 <span className="text-[10px] font-mono text-emerald-600">({resolvedRequests.length})</span>
               </button>
             </div>
 
             {/* Explanatory subtitle for current tab */}
             <div className="text-[11px] text-slate-500 bg-slate-50 p-2 rounded-lg border border-slate-100">
-              {feedTab === 'published' && '✓ Verified demands with ≥3 community endorsements, active on National Map & DPR queue.'}
+              {feedTab === 'published' && 'Verified demands with ≥3 community endorsements, active on National Map & DPR queue.'}
               {feedTab === 'review_queue' && '⏳ Newly lodged grievances. Like & endorse to approve them to the Live Map!'}
-              {feedTab === 'resolved' && '🎉 Completed civil repairs marked by Officers or confirmed by 3+ local citizens.'}
+              {feedTab === 'resolved' && 'Completed civil repairs marked by Officers or confirmed by 3+ local citizens.'}
             </div>
 
             {/* Quick Filter chips */}
@@ -1017,7 +1017,7 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                     : 'bg-blue-50 text-blue-700 hover:bg-blue-100'
                 }`}
               >
-                💧 Water
+                Water
               </button>
               <button
                 onClick={() => setSelectedFilterCategory('Roads')}
@@ -1027,7 +1027,7 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                     : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'
                 }`}
               >
-                🛣️ Roads
+                Roads
               </button>
               <button
                 onClick={() => setSelectedFilterCategory('Healthcare')}
@@ -1037,7 +1037,7 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                     : 'bg-rose-50 text-rose-700 hover:bg-rose-100'
                 }`}
               >
-                🏥 Health
+                Health
               </button>
               <button
                 onClick={() => setSelectedFilterCategory('School')}
@@ -1047,7 +1047,7 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                     : 'bg-amber-50 text-amber-700 hover:bg-amber-100'
                 }`}
               >
-                🏫 School
+                School
               </button>
             </div>
           </div>
@@ -1139,7 +1139,7 @@ export const CitizenPortal: React.FC<CitizenPortalProps> = ({
                   {req.isResolved && (
                     <div className="p-2.5 rounded-lg bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 space-y-1">
                       <div className="flex justify-between text-[11px] font-bold">
-                        <span>✅ Completed Work Sanction</span>
+                        <span>Completed Work Sanction</span>
                         <span>{req.resolvedAt}</span>
                       </div>
                       <p className="text-[11px] text-emerald-800">{req.resolutionNotes || 'Civil repair verified & completed.'}</p>
