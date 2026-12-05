@@ -244,7 +244,7 @@ export const App: React.FC = () => {
       />
 
       {/* Main Tab Content */}
-      <main className="flex-1">
+      <main className="flex-1 animate-jan-fade-up">
         {currentTab === 'citizen' && (
           <CitizenPortal
             requests={requests}
