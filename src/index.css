@@ -145,3 +145,38 @@ button:active:not(:disabled) {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---- Motion ---- */
+@keyframes overlay-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes pop-in {
+  0% { opacity: 0; transform: translateY(16px) scale(0.96); }
+  60% { opacity: 1; transform: translateY(-2px) scale(1.01); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-overlay-in { animation: overlay-in 0.25s ease-out both; }
+.animate-pop-in { animation: pop-in 0.42s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.animate-rise-in { animation: rise-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+.jan-card {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+.jan-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(20, 33, 61, 0.05), 0 16px 36px -14px rgba(20, 33, 61, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
